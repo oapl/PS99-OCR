@@ -38,6 +38,7 @@ You don't have to work out the numbers for the box. Run `PS99 OCR Tester.ahk`, h
 * **Check for blank first.** Blank means it isn't sure. Only `Text()` always gives its best guess.
 * **Keep the game visible.** Anything covering the text gets read instead.
 * **Window size:** positions are for an 800x600 window. Other sizes are scaled.
+<img width="552" height="92" alt="font-poppins-extrabold" src="https://github.com/user-attachments/assets/8f90cc30-e87c-46e8-82fe-88d8b5a989f7" />
 
 ## Fonts
 
@@ -45,9 +46,9 @@ Pet Sim 99 uses the following (known so far) fonts. The share is out of about 15
 
 | Font | Looks like, and where it's used | Share |
 |---|---|---:|
-| [Fredoka One](https://www.fontsquirrel.com/fonts/fredoka) | <img src="images/font-fredoka-one.png" width="240" alt="Quests 0123456789 in Fredoka One"><br>Quests, timers, menus, buttons, most signs | 59% |
-| [Poppins ExtraBold](https://fonts.google.com/specimen/Poppins) | <img src="images/font-poppins-extrabold.png" width="240" alt="x0123456789 % in Poppins ExtraBold"><br>Number of items in a booth, chances such as 8.2% | 18% |
-| [Poppins Bold](https://fonts.google.com/specimen/Poppins) | <img src="images/font-poppins-bold.png" width="240" alt="0123456789 kmbt in Poppins Bold"><br>Prices of items in the Plaza, amounts, small menu text | 18% |
-| [Poppins Black](https://fonts.google.com/specimen/Poppins) | <img src="images/font-poppins-black.png" width="240" alt="Rare 0123456789 in Poppins Black"><br>Tags such as Rare and Golden, red badges on tabs | 1% |
-| [Fuzzy Bubbles Bold](https://fonts.google.com/specimen/Fuzzy+Bubbles) | <img src="images/font-fuzzy-bubbles.png" width="240" alt="VIP Only! 0123456789 in Fuzzy Bubbles Bold"><br>A few signs, such as "VIP Only!" | under 1% |
+| [Fredoka One](https://www.fontsquirrel.com/fonts/fredoka) | <img src="https://github.com/user-attachments/assets/3211fa3e-0a90-4741-827a-a4e52d8e3593" width="240" alt="Quests 0123456789 in Fredoka One"><br>Quests, timers, menus, buttons, most signs | 59% |
+| [Poppins ExtraBold](https://fonts.google.com/specimen/Poppins) | <img src="https://github.com/user-attachments/assets/bcf036d9-458c-4b4d-bf3e-9a227d747611" width="240" alt="x0123456789 % in Poppins ExtraBold"><br>Number of items in a booth, chances such as 8.2% | 18% |
+| [Poppins Bold](https://fonts.google.com/specimen/Poppins) | <img src="https://github.com/user-attachments/assets/3535eb23-bf00-4718-a260-bcf31bfcc2f0" width="240" alt="0123456789 kmbt in Poppins Bold"><br>Prices of items in the Plaza, amounts, small menu text | 18% |
+| [Poppins Black](https://fonts.google.com/specimen/Poppins) | <img src="https://github.com/user-attachments/assets/326843d6-a077-4d95-a97d-7edf908afcf4" width="240" alt="Rare 0123456789 in Poppins Black"><br>Tags such as Rare and Golden, red badges on tabs | 1% |
+| [Fuzzy Bubbles Bold](https://fonts.google.com/specimen/Fuzzy+Bubbles) | <img src="https://github.com/user-attachments/assets/8f90cc30-e87c-46e8-82fe-88d8b5a989f7" width="240" alt="VIP Only! 0123456789 in Fuzzy Bubbles Bold"><br>A few signs, such as "VIP Only!" | under 1% |
 
