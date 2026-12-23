@@ -15,84 +15,6 @@ About 11 times faster than PaddleOCR and Capture2Text, and 5 times faster than T
 | <img src="https://github.com/user-attachments/assets/1839d27b-ac26-4c0e-8d20-2dfce591c69e" width="112" alt="Yes!"> | `Find()` | `Yes!` and its position, ready to click |
 | <img src="https://github.com/user-attachments/assets/a52fbad4-bc77-4a01-a5bd-8d1dfcf5952c" width="112" alt="Evolved Pets"> | `Text()` | `Evolve Pets` |
 
-<details>
-<summary>All the numbers, and how it was tested</summary>
-
-**Right answers**
-
-| | Booth prices (397) | Menus and signs (260) | Loosely cropped lines (302) | Lines on full screenshots (302) |
-|---|---:|---:|---:|---:|
-| **PS99 OCR** | 395 | 258 | 261 | 256 |
-| PaddleOCR small | 396 | 257 | 289 | 274 |
-| PaddleOCR medium | 397 | 259 | 288 | 278 |
-| PaddleOCR tiny | 367 | 230 | 231 | 218 |
-| Tesseract | 330 | 207 | 212 | 166 |
-| Capture2Text | 297 | 169 | 169 | 115 |
-
-**Speed and wrong prices**
-
-| | Time per line | Time per screenshot | Wrong prices from 300 part-hidden ones |
-|---|---:|---:|---:|
-| **PS99 OCR** | 3 ms | 0.18 s | 0 |
-| PaddleOCR small | 30 ms | 2.1 s | 164 |
-| PaddleOCR medium | 113 ms | 6.1 s | 174 |
-| PaddleOCR tiny | 7 ms | 0.36 s | 161 |
-| Tesseract | 21 ms | 0.98 s | 127 |
-| Capture2Text | 38 ms | 2.0 s | 132 |
-
-* **Scoring:** right means the same number, or the wanted words are in the text. Capitals, spaces and stray marks don't count against anyone.
-* **Pictures:** the last two columns of the first table come from 39 screenshots that weren't used to build PS99 OCR, and their right answers were written down before looking at any engine's. The booth prices, menus and signs were used while tuning it, so those columns are a little kind to it.
-* **Lines:** picked at random from the text that the PS99 OCR and PaddleOCR finders located, leaving out cut-off and overlapping text.
-* **Player names** above heads aren't in the tables. On full screenshots PS99 OCR read 4 of 28 and PaddleOCR small 27.
-* **Prices:** the part-hidden ones use `Price()`, which leaves unclear prices blank. On the 397 whole prices it got 385 right, left 12 blank and got none wrong. Plain `Text()` has no such check and got 176 of the 300 wrong.
-* **Numbers in known spots:** 93 of the loosely cropped lines are single numbers. `Count()` got 88 right and left 5 blank. PaddleOCR small got 91 right, medium 92, tiny 78, Tesseract 74 and Capture2Text 59.
-* **Versions:** PS99 OCR 1.1.0, [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) 3.8.0 (PP-OCRv6 models, ONNX Runtime), [Tesseract](https://github.com/tesseract-ocr/tesseract) 5.3.4 (tessdata_best), [Capture2Text](https://capture2text.sourceforge.net/) 4.6.3.
-* **Settings:** the ones that read the most. PaddleOCR small got the screenshots at double size. Tesseract and Capture2Text got cleaned pictures, with only the bright letters inside the dark outline left. Without the cleaning they read 136 and 69 of the 302 lines on full screenshots.
-* **Times** are averages from a slow two-core cloud machine without a graphics card, so use them to compare engines. Cleaning the pictures isn't included.
-
-</details>
-
-
-## How it works
-
-**1. Find the text.** A small neural network looks at the screen and marks where the text is.
-
-<p><img src="images/find.png" width="600" alt="Four buttons in a menu, with a box around each line of text on them: Trading, Terminal, Mailbox, Fishing, World, Grow your, Pet!"></p>
-
-**2. Read it.** A second one reads each line, letter by letter. It gives a few guesses and how sure it is of each.
-
-**3. Check it against the game's fonts.** For prices, and any number it isn't sure of, it redraws the best guesses in the game's own fonts and compares them with the screen. The closest match wins. A real example:
-
-| | | How sure | Match |
-|---|---|---:|---:|
-| On screen | <img src="images/check-screen.png" width="216" alt="1:20:41:37"> | | |
-| First guess | <img src="images/check-guess-1.png" width="216" alt="120:41:37"> | 54% | 65% |
-| Second guess | <img src="images/check-guess-2.png" width="216" alt="1:20:41:37"> | 21% | **77%** |
-
-The first guess missed a colon. The second one fits the screen better, so the answer is `1:20:41:37`.
-
-**4. Answer, or stay blank.** If nothing fits well enough, the answer is blank. The macro can then look again instead of acting on a wrong number.
-
-Both networks learned mostly from made-up game text: the game's words and numbers, drawn in its fonts on top of real screenshots. `PS99 OCR Collector.ahk` saves real text it wasn't sure about while you play, so the next version can learn from that too.
-
-
-## Fonts
-
-Pet Sim 99 uses the following (known so far) fonts. The share is out of about 15,000 text labels in the game.
-
-| Font | Looks like, and where it's used | Share |
-|---|---|---:|
-| [Fredoka One](https://www.fontsquirrel.com/fonts/fredoka) | <img src="images/font-fredoka-one.png" width="240" alt="Quests 0123456789 in Fredoka One"><br>Quests, timers, menus, buttons, most signs | 59% |
-| [Poppins ExtraBold](https://fonts.google.com/specimen/Poppins) | <img src="images/font-poppins-extrabold.png" width="240" alt="x0123456789 % in Poppins ExtraBold"><br>Number of items in a booth, chances such as 8.2% | 18% |
-| [Poppins Bold](https://fonts.google.com/specimen/Poppins) | <img src="images/font-poppins-bold.png" width="240" alt="0123456789 kmbt in Poppins Bold"><br>Prices of items in the Plaza, amounts, small menu text | 18% |
-| [Poppins Black](https://fonts.google.com/specimen/Poppins) | <img src="images/font-poppins-black.png" width="240" alt="Rare 0123456789 in Poppins Black"><br>Tags such as Rare and Golden, red badges on tabs | 1% |
-| [Fuzzy Bubbles Bold](https://fonts.google.com/specimen/Fuzzy+Bubbles) | <img src="images/font-fuzzy-bubbles.png" width="240" alt="VIP Only! 0123456789 in Fuzzy Bubbles Bold"><br>A few signs, such as "VIP Only!" | under 1% |
-
-* **Learned so far:** the first four.
-* **Also in the game:** tags on RNG auras use more than 20 other fonts, such as Bangers, Creepster and Josefin Sans. Player names use Roblox's own font.
-* **Colors:** about 7 in 10 labels are white. Outlines are mostly black (`#000000`), then `#2D2D2D` and `#5A5A5A`.
-
-
 ## Using it
 
 Needs [AutoHotkey v2](https://www.autohotkey.com/) (64-bit). Put `PS99OCR.ahk` and `PS99OCR.dll` next to your macro, and the `names` folder too if you use the lists.
@@ -116,3 +38,16 @@ You don't have to work out the numbers for the box. Run `PS99 OCR Tester.ahk`, h
 * **Check for blank first.** Blank means it isn't sure. Only `Text()` always gives its best guess.
 * **Keep the game visible.** Anything covering the text gets read instead.
 * **Window size:** positions are for an 800x600 window. Other sizes are scaled.
+
+## Fonts
+
+Pet Sim 99 uses the following (known so far) fonts. The share is out of about 15,000 text labels in the game.
+
+| Font | Looks like, and where it's used | Share |
+|---|---|---:|
+| [Fredoka One](https://www.fontsquirrel.com/fonts/fredoka) | <img src="images/font-fredoka-one.png" width="240" alt="Quests 0123456789 in Fredoka One"><br>Quests, timers, menus, buttons, most signs | 59% |
+| [Poppins ExtraBold](https://fonts.google.com/specimen/Poppins) | <img src="images/font-poppins-extrabold.png" width="240" alt="x0123456789 % in Poppins ExtraBold"><br>Number of items in a booth, chances such as 8.2% | 18% |
+| [Poppins Bold](https://fonts.google.com/specimen/Poppins) | <img src="images/font-poppins-bold.png" width="240" alt="0123456789 kmbt in Poppins Bold"><br>Prices of items in the Plaza, amounts, small menu text | 18% |
+| [Poppins Black](https://fonts.google.com/specimen/Poppins) | <img src="images/font-poppins-black.png" width="240" alt="Rare 0123456789 in Poppins Black"><br>Tags such as Rare and Golden, red badges on tabs | 1% |
+| [Fuzzy Bubbles Bold](https://fonts.google.com/specimen/Fuzzy+Bubbles) | <img src="images/font-fuzzy-bubbles.png" width="240" alt="VIP Only! 0123456789 in Fuzzy Bubbles Bold"><br>A few signs, such as "VIP Only!" | under 1% |
+
