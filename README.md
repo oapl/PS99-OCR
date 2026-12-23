@@ -1,5 +1,7 @@
 # PS99-OCR
-Wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creation. Are you new to making macros and don't know what OCR is? _God save the queen._ Hopefully you didn't start and give up when you did try because you started with **Tesseract**.
+I wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creation. Also one that wouldn't make me wanna kill myself. _(looking at you, Tesseract)_
+
+About 11 times faster than PaddleOCR and Capture2Text, and 5 times faster than Tesseract.
 
 ## Example of How it Reads/Saves Data
 
@@ -12,24 +14,6 @@ Wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creat
 | <img src="https://github.com/user-attachments/assets/4e5935f3-5315-4262-a691-ffdfa77892ef" width="164" alt="Lucky Eggs X"> | `Pick()` | `Lucky Eggs X`, chosen from a list of names |
 | <img src="https://github.com/user-attachments/assets/1839d27b-ac26-4c0e-8d20-2dfce591c69e" width="112" alt="Yes!"> | `Find()` | `Yes!` and its position, ready to click |
 | <img src="https://github.com/user-attachments/assets/a52fbad4-bc77-4a01-a5bd-8d1dfcf5952c"> | `Text()` | `Evolve Pets` |
-
-## Compared with general OCR
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/comparison-dark.png">
-  <img src="images/comparison-light.png" width="700" alt="PS99 OCR compared with general OCR. Text read correctly: PS99 OCR 85%, PaddleOCR 91%, Tesseract 55%, Capture2Text 38%. Time to read one screenshot: 0.2, 2.1, 1.0 and 2.0 seconds. Wrong price given when part of it is hidden: 0%, 55%, 42% and 44%.">
-</picture>
-</p>
-
-* **Made for the game's fonts:** reads far more than Tesseract and Capture2Text, and comes close to PaddleOCR.
-* **Fast:** about 11 times faster than PaddleOCR and Capture2Text, and 5 times faster than Tesseract.
-* **Won't guess a price:** if part of a price is hidden, `Price()` stays blank instead of giving a wrong one.
-* **Small:** one 1.4 MB DLL and one AHK file, nothing else to install.
-
-The 85% is for finding and reading text anywhere on the screen. Telling it where to look works better: of 93 numbers on those same screenshots, `Count()` got 88 right, left 5 blank and got none wrong.
-
-PaddleOCR is still better at loosely cropped text, and at player names, which use a different font.
 
 <details>
 <summary>All the numbers, and how it was tested</summary>
