@@ -3,18 +3,17 @@ Wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creat
 
 **OCR** turns a picture of text into text a program can use. A macro only sees the screen as pixels, so without it there's no way to know what a price or a timer says. General OCR has to cope with every font and language. This one only has to know one game: its fonts, its words and the way it writes numbers.
 
-
 ## What it reads
 
 | On screen | Function | What the macro gets |
 |---|---|---|
 | <img src="https://github.com/user-attachments/assets/db3711af-dc54-4fbb-87d8-5ec8e4806c37" width="95" alt="1.28m"> | `Price()` | `1280000` |
-| <img src="images/read-count.png" width="81" alt="x2105"> | `Count()` | `2105` |
-| <img src="images/read-timer.png" width="148" alt="Back in 2:41"> | `Timer()` | `161` (seconds) |
-| <img src="images/read-progress.png" width="119" alt="1.89k/2.5k"> | `Progress()` | have `1890`, need `2500` |
-| <img src="images/read-pick.png" width="164" alt="Lucky Eggs X"> | `Pick()` | `Lucky Eggs X`, chosen from a list of names |
-| <img src="images/read-find.png" width="112" alt="Yes!"> | `Find()` | `Yes!` and its position, ready to click |
-| <img src="images/read-text.png" width="152" alt="Evolve Pets"> | `Text()` | `Evolve Pets` |
+| <img src="https://github.com/user-attachments/assets/f1804f57-de47-4ab0-8774-1774c9921faa" width="81" alt="x2105"> | `Count()` | `2105` |
+| <img src="https://github.com/user-attachments/assets/49da29f9-23b4-4cb3-a19d-e2e2b9b87dcc" width="148" alt="Back in 2:41"> | `Timer()` | `161` (seconds) |
+| <img src="https://github.com/user-attachments/assets/6c88a40b-41df-4c08-9d59-ec52dd784399" width="119" alt="1.89k/2.5k"> | `Progress()` | have `1890`, need `2500` |
+| <img src="https://github.com/user-attachments/assets/4e5935f3-5315-4262-a691-ffdfa77892ef" width="164" alt="Lucky Eggs X"> | `Pick()` | `Lucky Eggs X`, chosen from a list of names |
+| <img src="https://github.com/user-attachments/assets/1839d27b-ac26-4c0e-8d20-2dfce591c69e" width="112" alt="Yes!"> | `Find()` | `Yes!` and its position, ready to click |
+| <img src="https://github.com/user-attachments/assets/a52fbad4-bc77-4a01-a5bd-8d1dfcf5952c"> | `Text()` | `Evolve Pets` |
 
 Lists of the game's names are included for `Pick()` and `Find()`: 3,946 pets, 557 eggs, 527 items, 177 enchants and more.
 
