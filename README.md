@@ -7,7 +7,7 @@ Wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creat
 * [PaddleOCR](https://github.com/PADDLEPADDLE/PADDLEOCR)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/comparison-dark.png">
+  <source media="(prefers-color-scheme: dark)" srcset="[images/comparison-dark.png](https://github.com/user-attachments/assets/2ef95996-53d9-42a6-8d53-9c64c640d2aa)">
   <img src="images/comparison-light.png" width="700" alt="PS99 OCR compared with general OCR. Text read correctly: PS99 OCR 85%, PaddleOCR 91%, Tesseract 55%, Capture2Text 38%. Time to read one screenshot: 0.2, 2.1, 1.0 and 2.0 seconds. Wrong price given when part of it is hidden: 0%, 55%, 42% and 44%.">
 </picture>
 
