@@ -22,7 +22,7 @@ F1:: {
 Run `PS99 OCR Tester.ahk`, hold F1 and drag over some text: it shows what it reads and copies the line of code.
 
 **NOTE:**
-* Only `Text()` always gives its best guess. Everything else will say "Blank" if it's not sure.
+* Only `Text()` guesses and shows what it read no matter what. Everything else will say "Blank" if it's not sure.
 * Don't have other software over the ROBLOX window. It _will_ read that as well.
 
 ## Example of How it Reads/Saves Data
