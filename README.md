@@ -1,9 +1,5 @@
 # PS99-OCR
-Wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creation. Inspired mainly from [Descolada's OCR](https://github.com/Descolada/OCR). While, it may not be the best performatively, it was the best in my heart. 😘
-
-For the purposes of making this as accurate as can be, I'll continue to test my PS99 OCR against other alternatives, and continue to attempt to identify known fonts used by PS99 as well.
-
-<p><img src="images/booth.png" width="760" alt="A row of items in a booth. The prices 978m, 1.28m, 72m, 848m, 5.6m and 750k are read as 978,000,000, 1,280,000, 72,000,000, 848,000,000, 5,600,000 and 750,000."></p>
+Wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creation. Are you new to making macros and don't know what OCR is? God save he queen. Hopefully you didn't start and give up when you did try because you started with **Tesseract**.
 
 **OCR** turns a picture of text into text a program can use. A macro only sees the screen as pixels, so without it there's no way to know what a price or a timer says. General OCR has to cope with every font and language. This one only has to know one game: its fonts, its words and the way it writes numbers.
 
