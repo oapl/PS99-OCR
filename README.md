@@ -1,6 +1,8 @@
 # PS99-OCR
 
-About 11 times faster than PaddleOCR and Capture2Text, and 5 times faster than Tesseract. Trained on all the known fonts that PS99 uses instead of attempting to be a global interpreter.
+An OCR specifically made for Pet Simulator 99. Trained on the known fonts that PS99 uses instead of attempting to be a global interpreter. 
+
+About 11 times faster than PaddleOCR and Capture2Text, and 5 times faster than Tesseract. 
 
 ## Using it
 
