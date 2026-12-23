@@ -1,5 +1,4 @@
 # PS99-OCR
-I wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creation. Also one that wouldn't make me wanna kill myself. _(looking at you, **Tesseract**)_
 
 About 11 times faster than PaddleOCR and Capture2Text, and 5 times faster than Tesseract.
 
