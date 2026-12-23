@@ -40,7 +40,7 @@ Run `PS99 OCR Tester.ahk`, hold F1 and drag over some text: it shows what it rea
 
 Pet Sim 99 uses the following (known so far) fonts.  
 
-Despite the fact that they almost all look *exactly* the same, painfully, they are not. And acknowledging it via OCR reading does help improve accuracy and performance.  
+Despite the fact that they almost all look *exactly* the same, painfully, they are not. And that's not just a guess, it's from the client's decompiled code of the game. Acknowledging this painfully annoying fact does help the OCR reading accuracy and performance.  
 
 | Font | Looks like, and where it's used | Share |
 |---|---|---:|
