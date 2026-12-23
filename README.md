@@ -1,6 +1,14 @@
 # PS99-OCR
 Wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creation. Inspired mainly from Descolada's OCR. While, it may not be the best performatively, it was the best in my heart. 😘
 
+For the purposes of making this as accurate as can be, I'll continue to test my PS99 OCR against other alternatives, and continue to attempt to identify known fonts used by PS99 as well.
+
+
+Pet Sim 99 uses the following (known so far) Fonts:
+1. Poppins Bold: Prices of items in the Plaza
+2. Poppins Extra Bold: # of Items in a booth
+3. Fredoka One (Quests, Timers, some signs)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/2ef95996-53d9-42a6-8d53-9c64c640d2aa">
   <img src="images/comparison-light.png" width="700" alt="PS99 OCR compared with general OCR. Text read correctly: PS99 OCR 85%, PaddleOCR 91%, Tesseract 55%, Capture2Text 38%. Time to read one screenshot: 0.2, 2.1, 1.0 and 2.0 seconds. Wrong price given when part of it is hidden: 0%, 55%, 42% and 44%.">
@@ -48,13 +56,3 @@ PaddleOCR is still better at loosely cropped text, and at player names, which us
 * **Times** are averages from a slow two-core cloud machine without a graphics card, so use them to compare engines. Cleaning the pictures isn't included.
 
 </details>
-
-Pet Sim 99 uses the following (known so far) Fonts:
-1. Poppins Bold: Prices of items in the Plaza
-2. Poppins Extra Bold: # of Items in a booth
-3. Fredoka One (Quests, Timers, some signs)
-
-Pet Sim 99 uses the following (known so far) Fonts:
-1. Poppins Bold: Prices of items in the Plaza
-2. Poppins Extra Bold: # of Items in a booth
-3. Fredoka One (Quests, Timers, some signs)
