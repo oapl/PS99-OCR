@@ -1,5 +1,5 @@
 # PS99-OCR
-Wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creation. Inspired mainly from Descolada's OCR.
+Wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creation. Inspired mainly from Descolada's OCR. While, it may not be the best performatively, it was the best in my heart. 😘
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/2ef95996-53d9-42a6-8d53-9c64c640d2aa">
