@@ -2,7 +2,6 @@
 Wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creation. Inspired mainly from Descolada's OCR.
 
 ### Tested Against:
-* [Descolada (ily 💖)](https://github.com/Descolada/OCR) (not measured yet)
 * [Tesseract](https://github.com/tesseract-ocr/tesseract)
 * [Capture2Text](https://capture2text.sourceforge.net/) 
 * [PaddleOCR](https://github.com/PADDLEPADDLE/PADDLEOCR)
