@@ -13,7 +13,7 @@ About 11 times faster than PaddleOCR and Capture2Text, and 5 times faster than T
 | <img src="https://github.com/user-attachments/assets/6c88a40b-41df-4c08-9d59-ec52dd784399" width="119" alt="1.89k/2.5k"> | `Progress()` | have `1890`, need `2500` |
 | <img src="https://github.com/user-attachments/assets/4e5935f3-5315-4262-a691-ffdfa77892ef" width="164" alt="Lucky Eggs X"> | `Pick()` | `Lucky Eggs X`, chosen from a list of names |
 | <img src="https://github.com/user-attachments/assets/1839d27b-ac26-4c0e-8d20-2dfce591c69e" width="112" alt="Yes!"> | `Find()` | `Yes!` and its position, ready to click |
-| <img src="https://github.com/user-attachments/assets/a52fbad4-bc77-4a01-a5bd-8d1dfcf5952c"> | `Text()` | `Evolve Pets` |
+| <img src="https://github.com/user-attachments/assets/a52fbad4-bc77-4a01-a5bd-8d1dfcf5952c" width="112" alt="Evolved Pets"> | `Text()` | `Evolve Pets` |
 
 <details>
 <summary>All the numbers, and how it was tested</summary>
