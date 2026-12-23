@@ -3,18 +3,6 @@ I wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro cre
 
 About 11 times faster than PaddleOCR and Capture2Text, and 5 times faster than Tesseract.
 
-## Example of How it Reads/Saves Data
-
-| On screen | Function | What the macro gets |
-|---|---|---|
-| <img src="https://github.com/user-attachments/assets/db3711af-dc54-4fbb-87d8-5ec8e4806c37" width="95" alt="1.28m"> | `Price()` | `1280000` |
-| <img src="https://github.com/user-attachments/assets/f1804f57-de47-4ab0-8774-1774c9921faa" width="81" alt="x2105"> | `Count()` | `2105` |
-| <img src="https://github.com/user-attachments/assets/49da29f9-23b4-4cb3-a19d-e2e2b9b87dcc" width="148" alt="Back in 2:41"> | `Timer()` | `161` (seconds) |
-| <img src="https://github.com/user-attachments/assets/6c88a40b-41df-4c08-9d59-ec52dd784399" width="119" alt="1.89k/2.5k"> | `Progress()` | have `1890`, need `2500` |
-| <img src="https://github.com/user-attachments/assets/4e5935f3-5315-4262-a691-ffdfa77892ef" width="164" alt="Lucky Eggs X"> | `Pick()` | `Lucky Eggs X`, chosen from a list of names |
-| <img src="https://github.com/user-attachments/assets/1839d27b-ac26-4c0e-8d20-2dfce591c69e" width="112" alt="Yes!"> | `Find()` | `Yes!` and its position, ready to click |
-| <img src="https://github.com/user-attachments/assets/a52fbad4-bc77-4a01-a5bd-8d1dfcf5952c" width="112" alt="Evolved Pets"> | `Text()` | `Evolve Pets` |
-
 ## Using it
 
 Needs [AutoHotkey v2](https://www.autohotkey.com/) (64-bit). Put `PS99OCR.ahk` and `PS99OCR.dll` next to your macro, and the `names` folder too if you use the lists.
@@ -31,13 +19,23 @@ F1:: {
         ToolTip price " diamonds"
 }
 ```
+Run `PS99 OCR Tester.ahk`, hold F1 and drag over some text: it shows what it reads and copies the line of code.
 
-You don't have to work out the numbers for the box. Run `PS99 OCR Tester.ahk`, hold F1 and drag over some text: it shows what it reads and copies the line of code.
+**NOTE:**
+* Only `Text()` always gives its best guess. Everything else will say "Blank" if it's not sure.
+* Don't have other software over the ROBLOX window. It _will_ read that as well.
 
-* **Tell it where to look if you can.** Searching the whole window often misses a digit on its own, like a single 5.
-* **Check for blank first.** Blank means it isn't sure. Only `Text()` always gives its best guess.
-* **Keep the game visible.** Anything covering the text gets read instead.
-* **Window size:** positions are for an 800x600 window. Other sizes are scaled.
+## Example of How it Reads/Saves Data
+
+| On screen | Function | What the macro gets |
+|---|---|---|
+| <img src="https://github.com/user-attachments/assets/db3711af-dc54-4fbb-87d8-5ec8e4806c37" width="95" alt="1.28m"> | `Price()` | `1280000` |
+| <img src="https://github.com/user-attachments/assets/f1804f57-de47-4ab0-8774-1774c9921faa" width="81" alt="x2105"> | `Count()` | `2105` |
+| <img src="https://github.com/user-attachments/assets/49da29f9-23b4-4cb3-a19d-e2e2b9b87dcc" width="148" alt="Back in 2:41"> | `Timer()` | `161` (seconds) |
+| <img src="https://github.com/user-attachments/assets/6c88a40b-41df-4c08-9d59-ec52dd784399" width="119" alt="1.89k/2.5k"> | `Progress()` | have `1890`, need `2500` |
+| <img src="https://github.com/user-attachments/assets/4e5935f3-5315-4262-a691-ffdfa77892ef" width="164" alt="Lucky Eggs X"> | `Pick()` | `Lucky Eggs X`, chosen from a list of names |
+| <img src="https://github.com/user-attachments/assets/1839d27b-ac26-4c0e-8d20-2dfce591c69e" width="112" alt="Yes!"> | `Find()` | `Yes!` and its position, ready to click |
+| <img src="https://github.com/user-attachments/assets/a52fbad4-bc77-4a01-a5bd-8d1dfcf5952c" width="112" alt="Evolved Pets"> | `Text()` | `Evolve Pets` |
 
 ## Fonts
 
