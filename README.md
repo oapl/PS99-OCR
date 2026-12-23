@@ -10,19 +10,6 @@ Wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creat
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/2ef95996-53d9-42a6-8d53-9c64c640d2aa">
   <img src="images/comparison-light.png" width="700" alt="PS99 OCR compared with general OCR. Text read correctly: PS99 OCR 85%, PaddleOCR 91%, Tesseract 55%, Capture2Text 38%. Time to read one screenshot: 0.2, 2.1, 1.0 and 2.0 seconds. Wrong price given when part of it is hidden: 0%, 55%, 42% and 44%.">
 </picture>
-# PS99-OCR
-Wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creation. Inspired mainly from Descolada's OCR.
-
-### Tested Against:
-* [Tesseract](https://github.com/tesseract-ocr/tesseract)
-* [Capture2Text](https://capture2text.sourceforge.net/) 
-* [PaddleOCR](https://github.com/PADDLEPADDLE/PADDLEOCR)
-
-| | PS99 OCR | PaddleOCR | Tesseract | Capture2Text |
-|---|:---:|:---:|:---:|:---:|
-| Text read correctly | **85%** | 91% | 55% | 38% |
-| Time to read one screenshot | **0.2 s** | 2.1 s | 1.0 s | 2.0 s |
-| Wrong price given when part of it is hidden | **0%** | 55% | 42% | 44% |
 
 * **Made for the game's fonts:** reads far more than Tesseract and Capture2Text, and comes close to PaddleOCR.
 * **Fast:** about 11 times faster than PaddleOCR and Capture2Text, and 5 times faster than Tesseract.
