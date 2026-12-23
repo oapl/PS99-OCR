@@ -38,7 +38,6 @@ You don't have to work out the numbers for the box. Run `PS99 OCR Tester.ahk`, h
 * **Check for blank first.** Blank means it isn't sure. Only `Text()` always gives its best guess.
 * **Keep the game visible.** Anything covering the text gets read instead.
 * **Window size:** positions are for an 800x600 window. Other sizes are scaled.
-<img width="552" height="92" alt="font-poppins-extrabold" src="https://github.com/user-attachments/assets/8f90cc30-e87c-46e8-82fe-88d8b5a989f7" />
 
 ## Fonts
 
