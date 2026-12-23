@@ -8,7 +8,7 @@ Wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creat
 
 | On screen | Function | What the macro gets |
 |---|---|---|
-| <img src="images/read-price.png" width="95" alt="1.28m"> | `Price()` | `1280000` |
+| <img src="https://github.com/user-attachments/assets/db3711af-dc54-4fbb-87d8-5ec8e4806c37" width="95" alt="1.28m"> | `Price()` | `1280000` |
 | <img src="images/read-count.png" width="81" alt="x2105"> | `Count()` | `2105` |
 | <img src="images/read-timer.png" width="148" alt="Back in 2:41"> | `Timer()` | `161` (seconds) |
 | <img src="images/read-progress.png" width="119" alt="1.89k/2.5k"> | `Progress()` | have `1890`, need `2500` |
