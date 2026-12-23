@@ -1,9 +1,7 @@
 # PS99-OCR
 Wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creation. Are you new to making macros and don't know what OCR is? _God save the queen._ Hopefully you didn't start and give up when you did try because you started with **Tesseract**.
 
-**OCR** turns a picture of text into text a program can use. A macro only sees the screen as pixels, so without it there's no way to know what a price or a timer says. General OCR has to cope with every font and language. This one only has to know one game: its fonts, its words and the way it writes numbers.
-
-## What it reads
+## Example of How it Reads/Saves Data
 
 | On screen | Function | What the macro gets |
 |---|---|---|
@@ -14,9 +12,6 @@ Wanted to make a highly tailored OCR for Pet Simulator 99 for easier macro creat
 | <img src="https://github.com/user-attachments/assets/4e5935f3-5315-4262-a691-ffdfa77892ef" width="164" alt="Lucky Eggs X"> | `Pick()` | `Lucky Eggs X`, chosen from a list of names |
 | <img src="https://github.com/user-attachments/assets/1839d27b-ac26-4c0e-8d20-2dfce591c69e" width="112" alt="Yes!"> | `Find()` | `Yes!` and its position, ready to click |
 | <img src="https://github.com/user-attachments/assets/a52fbad4-bc77-4a01-a5bd-8d1dfcf5952c"> | `Text()` | `Evolve Pets` |
-
-Lists of the game's names are included for `Pick()` and `Find()`: 3,946 pets, 557 eggs, 527 items, 177 enchants and more.
-
 
 ## Compared with general OCR
 
