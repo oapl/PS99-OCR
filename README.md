@@ -41,7 +41,7 @@ You don't have to work out the numbers for the box. Run `PS99 OCR Tester.ahk`, h
 
 ## Fonts
 
-Pet Sim 99 uses the following (known so far) fonts. The share is out of about 15,000 text labels in the game.
+Pet Sim 99 uses the following (known so far) fonts. Despite the fact that they almost all look *exactly* the same, painfully, they are not. And acknowledging it via OCR reading does help improve accuracy and performance.
 
 | Font | Looks like, and where it's used | Share |
 |---|---|---:|
