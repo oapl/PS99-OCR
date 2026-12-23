@@ -4,7 +4,7 @@ An OCR specifically made for Pet Simulator 99. Trained on the known fonts that P
 
 About 11 times faster than PaddleOCR and Capture2Text, and 5 times faster than Tesseract. 
 
-## Using it
+## How To Use
 
 Needs [AutoHotkey v2](https://www.autohotkey.com/) (64-bit). Put `PS99OCR.ahk` and `PS99OCR.dll` next to your macro, and the `names` folder too if you use the lists.
 
