@@ -34,8 +34,7 @@ Run `PS99 OCR Tester.ahk`, hold F1 and drag over some text: it shows what it rea
 
 | On screen | Function | What the macro gets |
 |---|---|---|
-| <img src="<img width="336" height="75" alt="read-timer" src="https://github.com/user-attachments/assets/440a8aa5-9b43-46e3-ba10-ed9f9eb8a262" />
-" width="112" alt="Back in 4:11"> | `Timer()` | `251` (seconds) |
+| <img src="https://github.com/user-attachments/assets/440a8aa5-9b43-46e3-ba10-ed9f9eb8a262" width="112" alt="Back in 4:11"> | `Timer()` | `251` (seconds) |
 | <img src="<img width="336" height="75" alt="read-timer" src="https://github.com/user-attachments/assets/206347b8-a9d9-447e-9f28-daf401f2e977" />
 " width="104" alt="672/850"> | `Progress()` | have `672`, need `850` |
 | <img src="<img width="609" height="60" alt="read-quest" src="https://github.com/user-attachments/assets/7f2732fe-a145-4d24-9e7a-008a397ae1a8" />
