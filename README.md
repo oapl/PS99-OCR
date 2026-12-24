@@ -1,8 +1,11 @@
 # PS99-OCR
 
-An OCR specifically made for Pet Simulator 99. Trained on the known fonts that PS99 uses instead of attempting to be a global interpreter. 
+An OCR specifically made for Pet Simulator 99. Trained on the known fonts that PS99 uses instead of attempting to be a global interpreter. Trained on 1,673 pictures, 494 videos, and roughly 11,900 frames of the game.
 
 About 11 times faster than PaddleOCR and Capture2Text, and 5 times faster than Tesseract. 
+
+v1.1.0: 87% confidence on text it's never sampled  
+v1.2.0: 95% Confidence on text it's never sampled  
 
 ## How To Use
 
