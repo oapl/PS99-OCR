@@ -33,7 +33,7 @@ Run `PS99 OCR Tester.ahk`, hold F1 and drag over some text: it shows what it rea
 | On screen | Function | What the macro gets |
 |---|---|---|
 | <img src="https://github.com/user-attachments/assets/440a8aa5-9b43-46e3-ba10-ed9f9eb8a262" width="112" alt="Back in 4:11"> | `Timer()` | `251` (seconds) |
-| <img src="https://github.com/user-attachments/assets/206347b8-a9d9-447e-9f28-daf401f2e977" width="104" alt="672/850"> | `Progress()` | have `672`, need `850` |
+| <img src="https://github.com/user-attachments/assets/6640ed27-26fd-48ed-90e6-937d060be450" width="104" alt="672/850"> | `Progress()` | have `672`, need `850` |
 | <img src="https://github.com/user-attachments/assets/7f2732fe-a145-4d24-9e7a-008a397ae1a8" width="200" alt="Hatch 30 of your best eggs"> | `Number()` | `30` |
 | <img src="https://github.com/user-attachments/assets/3ece2b13-ace4-45ca-95ec-015ff1f944d9" width="72" alt="7.37b"> | `Count()` | `7370000000` |
 | <img src="https://github.com/user-attachments/assets/dbab7998-5bd1-4a8e-aab4-2f357abf6672" width="58" alt="x2755"> | `Count()` | `2755` |
