@@ -46,7 +46,7 @@ Run `PS99 OCR Tester.ahk`, hold F1 and drag over some text: it shows what it rea
 
 Tested on 1,091 pieces of text from 188 screenshots, with loose boxes around them on purpose, plus 397 booth prices. None of them were used for practice.
 
-| What | Such as | Read right |
+| What | Examples | Accuracy |
 |---|---|---:|
 | Quests and progress | `Use 5 Tier III Potions`, `672/850` | 100% |
 | Booth prices | `1.28m` | 99% |
