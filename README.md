@@ -29,6 +29,7 @@ Run `PS99 OCR Tester.ahk`, hold F1 and drag over some text: it shows what it rea
 * Don't have other software over the ROBLOX window. It _will_ read that as well.
 
 ## Function Examples
+![Uploading image.png…]()
 
 | On screen | Function | What the macro gets |
 |---|---|---|
@@ -37,7 +38,7 @@ Run `PS99 OCR Tester.ahk`, hold F1 and drag over some text: it shows what it rea
 | <img src="https://github.com/user-attachments/assets/7f2732fe-a145-4d24-9e7a-008a397ae1a8" width="200" alt="Hatch 30 of your best eggs"> | `Number()` | `30` |
 | <img src="https://github.com/user-attachments/assets/3ece2b13-ace4-45ca-95ec-015ff1f944d9" width="72" alt="7.37b"> | `Count()` | `7370000000` |
 | <img src="https://github.com/user-attachments/assets/dbab7998-5bd1-4a8e-aab4-2f357abf6672" width="58" alt="x2755"> | `Count()` | `2755` |
-| <img src="https://github.com/user-attachments/assets/a6568cc3-aaec-45dd-987a-c84956806d0a" width="109" alt="Fuse Pets"> | `Find()` | `Fuse Pets` and its position, ready to click |
+| <img src="https://github.com/user-attachments/assets/51abbee2-8944-47ed-8b60-4db377399954" width="109" alt="Fuse Pets"> | `Find()` | `Fuse Pets` and its position, ready to click |
 | <img src="https://github.com/user-attachments/assets/97c79fe9-2f70-4484-933e-cf651063d0b8" width="195" alt="Huge Triumphant Eagle"> | `Pick()` | `Huge Triumphant Eagle`, chosen from a list of names |
 | <img src="https://github.com/user-attachments/assets/993151aa-b6c9-4f44-82d0-829cad8d29a7" width="179" alt="3x HUGE CHANCE!"> | `Text()` | `3x HUGE CHANCE!` |
 | <img src="https://github.com/user-attachments/assets/2d1d49f3-cad3-48d0-815a-ab1dea7354f0" width="95" alt="1.28m"> | `Price()` | `1280000`, for booths |
