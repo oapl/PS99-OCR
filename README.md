@@ -35,22 +35,14 @@ Run `PS99 OCR Tester.ahk`, hold F1 and drag over some text: it shows what it rea
 | On screen | Function | What the macro gets |
 |---|---|---|
 | <img src="https://github.com/user-attachments/assets/440a8aa5-9b43-46e3-ba10-ed9f9eb8a262" width="112" alt="Back in 4:11"> | `Timer()` | `251` (seconds) |
-| <img src="<img width="336" height="75" alt="read-timer" src="https://github.com/user-attachments/assets/206347b8-a9d9-447e-9f28-daf401f2e977" />
-" width="104" alt="672/850"> | `Progress()` | have `672`, need `850` |
-| <img src="<img width="609" height="60" alt="read-quest" src="https://github.com/user-attachments/assets/7f2732fe-a145-4d24-9e7a-008a397ae1a8" />
-" width="200" alt="Hatch 30 of your best eggs"> | `Number()` | `30` |
-| <img src="<img width="216" height="84" alt="read-count" src="https://github.com/user-attachments/assets/3ece2b13-ace4-45ca-95ec-015ff1f944d9" />
-" width="72" alt="7.37b"> | `Count()` | `7370000000` |
-| <img src="<img width="174" height="87" alt="read-items" src="https://github.com/user-attachments/assets/dbab7998-5bd1-4a8e-aab4-2f357abf6672" />
-" width="58" alt="x2755"> | `Count()` | `2755` |
-| <img src="<img width="174" height="87" alt="read-items" src="https://github.com/user-attachments/assets/a6568cc3-aaec-45dd-987a-c84956806d0a" />
-" width="109" alt="Fuse Pets"> | `Find()` | `Fuse Pets` and its position, ready to click |
-| <img src="<img width="585" height="69" alt="read-pick" src="https://github.com/user-attachments/assets/97c79fe9-2f70-4484-933e-cf651063d0b8" />
-" width="195" alt="Huge Triumphant Eagle"> | `Pick()` | `Huge Triumphant Eagle`, chosen from a list of names |
-| <img src="<img width="537" height="72" alt="read-text" src="https://github.com/user-attachments/assets/993151aa-b6c9-4f44-82d0-829cad8d29a7" />
-" width="179" alt="3x HUGE CHANCE!"> | `Text()` | `3x HUGE CHANCE!` |
-| <img src="<img width="285" height="123" alt="read-price" src="https://github.com/user-attachments/assets/2d1d49f3-cad3-48d0-815a-ab1dea7354f0" />
-" width="95" alt="1.28m"> | `Price()` | `1280000`, for booths |
+| <img src="https://github.com/user-attachments/assets/206347b8-a9d9-447e-9f28-daf401f2e977" width="104" alt="672/850"> | `Progress()` | have `672`, need `850` |
+| <img src="https://github.com/user-attachments/assets/7f2732fe-a145-4d24-9e7a-008a397ae1a8" width="200" alt="Hatch 30 of your best eggs"> | `Number()` | `30` |
+| <img src="https://github.com/user-attachments/assets/3ece2b13-ace4-45ca-95ec-015ff1f944d9" width="72" alt="7.37b"> | `Count()` | `7370000000` |
+| <img src="https://github.com/user-attachments/assets/dbab7998-5bd1-4a8e-aab4-2f357abf6672" width="58" alt="x2755"> | `Count()` | `2755` |
+| <img src="https://github.com/user-attachments/assets/a6568cc3-aaec-45dd-987a-c84956806d0a" width="109" alt="Fuse Pets"> | `Find()` | `Fuse Pets` and its position, ready to click |
+| <img src="https://github.com/user-attachments/assets/97c79fe9-2f70-4484-933e-cf651063d0b8" width="195" alt="Huge Triumphant Eagle"> | `Pick()` | `Huge Triumphant Eagle`, chosen from a list of names |
+| <img src="https://github.com/user-attachments/assets/993151aa-b6c9-4f44-82d0-829cad8d29a7" width="179" alt="3x HUGE CHANCE!"> | `Text()` | `3x HUGE CHANCE!` |
+| <img src="https://github.com/user-attachments/assets/2d1d49f3-cad3-48d0-815a-ab1dea7354f0" width="95" alt="1.28m"> | `Price()` | `1280000`, for booths |
 
 ## How Well It Reads
 
